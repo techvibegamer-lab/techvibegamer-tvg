@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techvibe Gamer - Safe Minecraft Downloads, Guides & Resources</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Access secure and verified Minecraft downloads, shaders, texture packs, maps, clients, modpacks, and optimization tutorials. 100% Malware-Free.">
+  <meta name="keywords" content="Minecraft, Shaders, Mods, Texture Packs, Iris Shaders, RLCraft, Resource Packs, Sodium, Fabric, Minecraft Launchers, Safe Downloads, Gaming Portal">
+  <meta name="author" content="Techvibe Gamer">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Techvibe Gamer - Safe Minecraft Downloads & Resources">
+  <meta property="og:description" content="Access verified and secure Minecraft downloads, shaders, modpacks, and optimization guides. Checked by automated sandboxes.">
+  <meta property="og:image" content="logo-white-hoodie-boy.png">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo-white-hoodie-boy.png">
+  
+  <!-- Styling and Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Custom Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'mc-darker': '#05070a',
+            'mc-dark': '#090b11',
+            'neon-green': '#10b981',
+            'neon-green-glow': 'rgba(16, 185, 129, 0.35)',
+            'mc-cyan': '#06b6d4',
+            'mc-cyan-glow': 'rgba(6, 182, 212, 0.35)',
+            'mc-blue': '#3b82f6',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="min-h-screen bg-mc-dark text-gray-100 font-sans selection:bg-neon-green selection:text-black mc-pattern">
+
+  <!-- Background Glow Orbs -->
+  <div class="absolute top-0 left-0 w-full h-[600px] bg-gradient-to-b from-neon-green/10 via-mc-cyan/5 to-transparent pointer-events-none z-0"></div>
+  <div class="fixed top-[30%] left-[10%] w-72 h-72 bg-neon-green/5 blur-[100px] rounded-full pointer-events-none z-0 ambient-glow-green"></div>
+  <div class="fixed bottom-[20%] right-[10%] w-96 h-96 bg-mc-cyan/5 blur-[120px] rounded-full pointer-events-none z-0 ambient-glow-cyan"></div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-mc-dark/85 border-b border-neon-green/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo -->
+        <a href="#home" id="nav-logo" class="flex items-center space-x-3 cursor-pointer group">
+          <div class="w-12 h-12 bg-gradient-to-br from-yellow-400 via-orange-500 to-neon-green rounded-full flex items-center justify-center shadow-lg shadow-neon-green/20 border-2 border-neon-green/40 overflow-hidden transform group-hover:scale-105 transition-all duration-300">
+            <img src="logo-white-hoodie-boy.png" alt="Techvibe Gamer Logo" id="logo-nav-img" class="w-full h-full object-cover scale-110">
+          </div>
+          <div>
+            <span class="text-xl font-extrabold tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-neon-green via-teal-300 to-mc-cyan uppercase">
+              Techvibe
+            </span>
+            <span class="text-xs block text-gray-400 font-bold tracking-widest -mt-1 uppercase">Gamer Hub</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-1" id="desktop-nav">
+          <a href="#home" data-view="home" class="nav-link px-4 py-2 rounded-md text-sm font-semibold tracking-wide text-neon-green bg-neon-green/10 border-b-2 border-neon-green transition-all duration-200">Home</a>
+          <a href="#downloads" data-view="downloads" class="nav-link px-4 py-2 rounded-md text-sm font-semibold tracking-wide text-gray-300 hover:text-neon-green hover:bg-gray-800/40 transition-all duration-200">Downloads</a>
+          <a href="#launchers" data-view="launchers" class="nav-link px-4 py-2 rounded-md text-sm font-semibold tracking-wide text-gray-300 hover:text-neon-green hover:bg-gray-800/40 transition-all duration-200">Launchers</a>
+          <a href="#guides" data-view="guides" class="nav-link px-4 py-2 rounded-md text-sm font-semibold tracking-wide text-gray-300 hover:text-neon-green hover:bg-gray-800/40 transition-all duration-200">Guides</a>
+          <a href="#contact" data-view="contact" class="nav-link px-4 py-2 rounded-md text-sm font-semibold tracking-wide text-gray-300 hover:text-neon-green hover:bg-gray-800/40 transition-all duration-200">Contact</a>
+        </nav>
+
+        <!-- Right Side Console Button -->
+        <div class="hidden md:flex items-center space-x-4">
+          <a href="#admin" id="console-btn" class="flex items-center space-x-2 px-4 py-2 rounded-lg bg-gradient-to-r from-neon-green to-teal-600 text-black font-bold text-sm tracking-wide shadow-md shadow-neon-green/10 hover:shadow-neon-green/30 hover:-translate-y-0.5 transition-all">
+            <i data-lucide="terminal" class="w-4 h-4"></i>
+            <span>Console Panel</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Hamburger -->
+        <div class="md:hidden">
+          <button id="mobile-menu-btn" class="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-gray-800 focus:outline-none">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer menu -->
+    <div id="mobile-menu-drawer" class="hidden md:hidden bg-mc-dark border-b border-neon-green/10 px-4 pt-2 pb-4 space-y-1">
+      <a href="#home" data-view="home" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-bold text-neon-green bg-neon-green/10 border-l-4 border-neon-green transition-all">Home Portal</a>
+      <a href="#downloads" data-view="downloads" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-bold text-gray-300 hover:bg-gray-800 transition-all">All Downloads</a>
+      <a href="#launchers" data-view="launchers" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-bold text-gray-300 hover:bg-gray-800 transition-all">Launchers List</a>
+      <a href="#guides" data-view="guides" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-bold text-gray-300 hover:bg-gray-800 transition-all">Guides & News</a>
+      <a href="#contact" data-view="contact" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-bold text-gray-300 hover:bg-gray-800 transition-all">Get Support</a>
+      <a href="#admin" data-view="admin" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-bold text-gray-300 hover:bg-gray-800 transition-all">Developer Console</a>
+    </div>
+  </header>
+
+  <!-- Main View Container -->
+  <main class="relative z-10" id="main-content">
+    
+    <!-- VIEW: HOME -->
+    <section id="view-home" class="view-section">
+      <!-- Hero Section -->
+      <div class="relative overflow-hidden py-16 lg:py-28 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Left Hero Text -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div class="inline-flex items-center space-x-2 bg-neon-green/10 border border-neon-green/30 rounded-full px-4 py-1.5 text-neon-green text-xs font-semibold uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-neon-green animate-ping"></span>
+              <span>Fully Verified Minecraft Resource Center</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-6xl font-black tracking-tight leading-tight text-white uppercase">
+              Level Up Your <br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-neon-green via-teal-300 to-mc-cyan">
+                Minecraft Experience
+              </span>
+            </h1>
+            
+            <p class="text-gray-400 text-lg max-w-2xl mx-auto lg:mx-0">
+              Access elite-grade mods, hyper-realistic shader packs, high-definition resource layouts, client launchers, and comprehensive speed tuning frameworks. Securely vetted, completely free.
+            </p>
+            
+            <!-- Hero Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+              <a href="#downloads" class="w-full sm:w-auto px-8 py-4 rounded-xl glow-btn-green font-extrabold text-base tracking-wide flex items-center justify-center space-x-2">
+                <i data-lucide="download" class="w-5 h-5"></i>
+                <span>Explore Downloads</span>
+              </a>
+              <a href="#guides" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gray-800 hover:bg-gray-700/80 border border-gray-700 text-white font-extrabold text-base tracking-wide hover:-translate-y-1 transition-all flex items-center justify-center space-x-2">
+                <i data-lucide="book-open" class="w-5 h-5 text-neon-green"></i>
+                <span>Installation Guides</span>
+              </a>
+            </div>
+
+            <!-- Features Trust Band -->
+            <div class="pt-8 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs text-gray-500 font-semibold tracking-wider">
+              <span class="flex items-center space-x-1">
+                <i data-lucide="shield-check" class="w-4 h-4 text-neon-green"></i>
+                <span>100% Virus-Free Assured</span>
+              </span>
+              <span class="flex items-center space-x-1">
+                <i data-lucide="zap" class="w-4 h-4 text-mc-cyan"></i>
+                <span>Ultra-Fast CDN Mirrors</span>
+              </span>
+              <span class="flex items-center space-x-1">
+                <i data-lucide="users" class="w-4 h-4 text-neon-green"></i>
+                <span>Active Creator Community</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Hero Visual -->
+          <div class="lg:col-span-5 relative flex justify-center">
+            <div class="relative group w-80 sm:w-96 aspect-square bg-[#131722] rounded-3xl border border-yellow-500/20 p-6 shadow-2xl shadow-yellow-500/10 flex flex-col justify-between overflow-hidden">
+              <div class="absolute top-0 right-0 w-32 h-32 bg-yellow-500/10 rounded-full blur-2xl"></div>
+              <div class="absolute bottom-0 left-0 w-32 h-32 bg-neon-green/10 rounded-full blur-2xl"></div>
+              
+              <!-- Badge -->
+              <div class="flex justify-between items-start z-10">
+                <span class="text-xs bg-yellow-400/20 text-yellow-400 px-3 py-1 rounded-md font-bold uppercase tracking-widest border border-yellow-400/30">Mascot Identity</span>
+                <div class="w-8 h-8 rounded-full bg-neon-green/20 border border-neon-green flex items-center justify-center text-neon-green font-bold">✔</div>
+              </div>
+
+              <!-- Mascot Image Frame -->
+              <div class="my-auto text-center space-y-4 z-10">
+                <div class="w-36 h-36 mx-auto rounded-full overflow-hidden border-4 border-yellow-400 shadow-xl shadow-yellow-500/20 transform group-hover:scale-105 duration-300">
+                  <img src="logo-white-hoodie-boy.png" alt="Crown Mascot Warrior" class="w-full h-full object-cover">
+                </div>
+                <div>
+                  <h3 class="text-xl font-black text-white tracking-wide uppercase">Techvibe Champion</h3>
+                  <p class="text-xs text-yellow-400 font-mono tracking-wider mt-1 uppercase">Official System Emblem</p>
+                </div>
+              </div>
+
+              <!-- Details Box -->
+              <div class="border-t border-gray-800/80 pt-4 flex justify-between text-center z-10">
+                <div>
+                  <p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Engine Pack</p>
+                  <p class="text-sm font-extrabold text-white">Iris Core Ready</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Verification</p>
+                  <p class="text-sm font-extrabold text-neon-green">Heuristics OK</p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Mirror Latency</p>
+                  <p class="text-sm font-extrabold text-white">Low-Ping P2P</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Trust Grid -->
+      <section class="bg-gray-950/60 border-y border-neon-green/10 py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+          <div class="text-center mb-10">
+            <span class="text-xs text-neon-green font-mono font-bold tracking-widest uppercase">Verified Features & Security Grid</span>
+            <h2 class="text-2xl font-black text-white uppercase tracking-wider mt-1">Direct Developer Integration Guidelines</h2>
+          </div>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <!-- Trust item 1 -->
+            <div class="bg-[#11141e]/50 p-5 rounded-2xl border border-gray-800/80 hover:border-neon-green/20 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-neon-green/10 text-neon-green flex items-center justify-center mb-4">
+                  <i data-lucide="shield" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wide">✓ Secure Downloads</h4>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Direct end-to-end encrypted download paths to reduce redirects and phishing threats.</p>
+              </div>
+              <span class="text-[10px] text-neon-green font-mono mt-4 block">ACTIVE SSL</span>
+            </div>
+            <!-- Trust item 2 -->
+            <div class="bg-[#11141e]/50 p-5 rounded-2xl border border-gray-800/80 hover:border-neon-green/20 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-mc-cyan/10 text-mc-cyan flex items-center justify-center mb-4">
+                  <i data-lucide="link" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wide">✓ Verified Links</h4>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Cross-referenced directly with original developer signatures and hashes.</p>
+              </div>
+              <span class="text-[10px] text-mc-cyan font-mono mt-4 block">SHA-256 CHECK</span>
+            </div>
+            <!-- Trust item 3 -->
+            <div class="bg-[#11141e]/50 p-5 rounded-2xl border border-gray-800/80 hover:border-neon-green/20 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-neon-green/10 text-neon-green flex items-center justify-center mb-4">
+                  <i data-lucide="binary" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wide">✓ Malware Checked</h4>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Systematically processed through an automated structural inspection sandbox pipeline.</p>
+              </div>
+              <span class="text-[10px] text-neon-green font-mono mt-4 block">SANDBOX CLEARED</span>
+            </div>
+            <!-- Trust item 4 -->
+            <div class="bg-[#11141e]/50 p-5 rounded-2xl border border-gray-800/80 hover:border-neon-green/20 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-mc-cyan/10 text-mc-cyan flex items-center justify-center mb-4">
+                  <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wide">✓ Updated Content</h4>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Continually verified against newly released game editions including Tricky Trials compatibility.</p>
+              </div>
+              <span class="text-[10px] text-mc-cyan font-mono mt-4 block">AUTO RE-CHECK</span>
+            </div>
+            <!-- Trust item 5 -->
+            <div class="bg-[#11141e]/50 p-5 rounded-2xl border border-gray-800/80 hover:border-neon-green/20 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-10 h-10 rounded-lg bg-neon-green/10 text-neon-green flex items-center justify-center mb-4">
+                  <i data-lucide="heart" class="w-5 h-5"></i>
+                </div>
+                <h4 class="text-sm font-bold text-white uppercase tracking-wide">✓ Community Focused</h4>
+                <p class="text-xs text-gray-400 mt-2 leading-relaxed">Config assistance, installation guides, and debugging support for community setups.</p>
+              </div>
+              <span class="text-[10px] text-neon-green font-mono mt-4 block">LOCAL SYNC</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Downloads Cards -->
+      <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center justify-between mb-12">
+          <div>
+            <h2 class="text-3xl font-black text-white uppercase tracking-wider">
+              Featured <span class="text-neon-green">Downloads</span>
+            </h2>
+            <p class="text-gray-400 text-sm mt-1">Highly requested community modifications, tested and certified secure.</p>
+          </div>
+          <a href="#downloads" class="mt-4 md:mt-0 px-5 py-2.5 rounded-lg border border-neon-green/30 text-neon-green font-bold hover:bg-neon-green/10 transition-all text-sm flex items-center space-x-2">
+            <span>Browse All Downloads</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <!-- Home Featured Downloads container -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="home-featured-downloads">
+          <!-- Dynamic injection from app.js -->
+        </div>
+      </section>
+
+      <!-- Featured Guides -->
+      <section class="bg-[#0b0d14] py-20 px-4 sm:px-6 lg:px-8 border-y border-gray-900">
+        <div class="max-w-7xl mx-auto">
+          <div class="flex flex-col md:flex-row items-center justify-between mb-12">
+            <div>
+              <h2 class="text-3xl font-black text-white uppercase tracking-wider">
+                Ultimate <span class="text-mc-cyan">Guides & Tutorials</span>
+              </h2>
+              <p class="text-gray-400 text-sm mt-1">In-depth optimization, building tactics, and configuration mechanics.</p>
+            </div>
+            <a href="#guides" class="mt-4 md:mt-0 px-5 py-2.5 rounded-lg border border-mc-cyan/30 text-mc-cyan font-bold hover:bg-mc-cyan/10 transition-all text-sm flex items-center space-x-2">
+              <span>Read All Articles</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="home-featured-guides">
+            <!-- Dynamic injection from app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Launchers Showcase Section -->
+      <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-3xl font-black text-white uppercase tracking-wider">
+            Popular <span class="text-neon-green">Launchers</span>
+          </h2>
+          <p class="text-gray-400 text-sm mt-2">
+            Launch multi-instance modded accounts effortlessly. Select from verified open-source and customizable engines.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="home-featured-launchers">
+          <!-- Dynamic injection from app.js -->
+        </div>
+      </section>
+
+      <!-- Community Channels -->
+      <section class="bg-gradient-to-r from-emerald-950/20 via-cyan-950/10 to-emerald-950/20 py-20 px-4 border-t border-gray-900">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+          <div class="inline-flex p-3 rounded-2xl bg-neon-green/10 text-neon-green border border-neon-green/20">
+            <i data-lucide="users" class="w-8 h-8"></i>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black text-white uppercase">
+            Join the Techvibe Elite Community
+          </h2>
+          <p class="text-gray-300 max-w-2xl mx-auto">
+            Find teammates, suggest new client features, share custom worlds, and chat real-time with seasoned server admins and modpack designers.
+          </p>
+
+          <div class="flex flex-col sm:flex-row justify-center items-center gap-4 pt-4">
+            <a href="https://discord.com" target="_blank" rel="noreferrer" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-[#5865F2] hover:bg-[#4752C4] text-white font-extrabold text-sm tracking-wider flex items-center justify-center space-x-3 transition-all">
+              <i data-lucide="message-square" class="w-5 h-5"></i>
+              <span>Connect Discord</span>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noreferrer" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-[#FF0000] hover:bg-[#CC0000] text-white font-extrabold text-sm tracking-wider flex items-center justify-center space-x-3 transition-all">
+              <i data-lucide="youtube" class="w-5 h-5"></i>
+              <span>Developer Channel</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- VIEW: DOWNLOADS DIRECTORY -->
+    <section id="view-downloads" class="view-section hidden py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h1 class="text-4xl font-black text-white uppercase tracking-wider">
+          Safe <span class="text-neon-green">Downloads Center</span>
+        </h1>
+        <p class="text-gray-400 text-sm mt-2">
+          Fast secure downloads for Minecraft. Select your mod category, search instantly, and get fully verified game files.
+        </p>
+
+        <!-- Search Bar -->
+        <div class="mt-8 relative max-w-xl mx-auto">
+          <input type="text" id="downloads-search" placeholder="Search for shaders, resource packs, mods..." class="w-full bg-[#11141e] border-2 border-gray-800 focus:border-neon-green rounded-xl px-5 py-4 pl-12 text-white placeholder-gray-500 focus:outline-none transition-all">
+          <div class="absolute left-4 top-4 text-gray-500">
+            <i data-lucide="search" class="w-5 h-5"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap justify-center gap-2.5 mb-12" id="downloads-categories">
+        <!-- Injected from app.js -->
+      </div>
+
+      <!-- Downloads Grid list -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="downloads-list">
+        <!-- Injected dynamically -->
+      </div>
+    </section>
+
+    <!-- VIEW: DOWNLOAD DETAIL -->
+    <section id="view-download-detail" class="view-section hidden py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <!-- Back to directory button -->
+      <a href="#downloads" class="flex items-center space-x-2 text-neon-green font-bold mb-8 hover:underline">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        <span>Back to Downloads Directory</span>
+      </a>
+
+      <!-- Detail Layout grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12" id="download-detail-container">
+        <!-- Injected dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- VIEW: LAUNCHERS -->
+    <section id="view-launchers" class="view-section hidden py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h1 class="text-4xl font-black text-white uppercase tracking-wider">
+          Minecraft <span class="text-neon-green">Launchers Hub</span>
+        </h1>
+        <p class="text-gray-400 text-sm mt-2">
+          Manage your mods and profiles seamlessly. Compare official, custom, and community builders.
+        </p>
+      </div>
+
+      <div class="space-y-12" id="launchers-list">
+        <!-- Injected dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- VIEW: GUIDES DIRECTORY -->
+    <section id="view-guides" class="view-section hidden py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h1 class="text-4xl font-black text-white uppercase tracking-wider">
+          Minecraft <span class="text-mc-cyan">Guides & Tutorials</span>
+        </h1>
+        <p class="text-gray-400 text-sm mt-2">
+          Stay updated with modern game mechanics, FPS tuning frameworks, server-building guidelines, and official version reviews.
+        </p>
+      </div>
+
+      <!-- Articles Grid list -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="guides-list">
+        <!-- Injected dynamically -->
+      </div>
+    </section>
+
+    <!-- VIEW: GUIDE DETAIL -->
+    <section id="view-guide-detail" class="view-section hidden py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+      <!-- Back button -->
+      <a href="#guides" class="flex items-center space-x-2 text-mc-cyan font-bold mb-8 hover:underline">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i>
+        <span>Back to Guides & Tutorials</span>
+      </a>
+
+      <!-- Detailed Article container -->
+      <article class="space-y-6" id="guide-detail-container">
+        <!-- Injected dynamically -->
+      </article>
+    </section>
+
+    <!-- VIEW: CONTACT -->
+    <section id="view-contact" class="view-section hidden py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <h1 class="text-4xl font-black text-white uppercase tracking-wider">
+          Support <span class="text-neon-green">Hub & Ticketing</span>
+        </h1>
+        <p class="text-gray-400 text-sm mt-2">
+          Having problems importing files, installing shaders, or dealing with client crash loops? Contact our technical team.
+        </p>
+      </div>
+
+      <div class="bg-[#11141e] border border-gray-800 rounded-3xl p-6 sm:p-10 shadow-2xl relative">
+        <!-- Success Modal Overlay inside form -->
+        <div id="contact-success-overlay" class="hidden absolute inset-0 bg-gray-950/95 rounded-3xl flex flex-col items-center justify-center p-6 text-center z-10 transition-all">
+          <div class="w-16 h-16 bg-neon-green/10 text-neon-green border border-neon-green/20 rounded-full flex items-center justify-center mb-4">
+            <i data-lucide="check-circle" class="w-8 h-8"></i>
+          </div>
+          <h3 class="text-2xl font-black text-white uppercase">Ticket Logged Successfully!</h3>
+          <p class="text-gray-400 text-sm mt-2 max-w-md">Your support ticket has been registered in our database. One of our technical engineers will contact you at your submitted email within 12 hours.</p>
+        </div>
+
+        <form id="contact-form" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Your Name</label>
+              <input type="text" id="contact-name" required placeholder="e.g. Alex Survivalist" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Email Address</label>
+              <input type="email" id="contact-email" required placeholder="e.g. alex@gmail.com" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Subject / Problem Category</label>
+            <input type="text" id="contact-subject" required placeholder="e.g. Shaders are causing game crashes" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Elaborate your ticket / Error details</label>
+            <textarea id="contact-message" required rows="5" placeholder="Elaborate your launcher, JVM arguments, Minecraft build version, and any errors logged..." class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none"></textarea>
+          </div>
+
+          <div class="pt-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <span class="text-[11px] text-gray-500 font-medium">Standard Response Window: &lt; 12 Hours</span>
+            <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-neon-green to-teal-500 text-black font-extrabold text-sm uppercase tracking-wider hover:shadow-lg hover:shadow-neon-green/20">
+              Submit Support Ticket
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- VIEW: ADMIN PANEL -->
+    <section id="view-admin" class="view-section hidden py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <!-- Admin Header -->
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between pb-8 border-b border-gray-900 mb-8 gap-4">
+        <div class="flex items-center space-x-4">
+          <div class="w-14 h-14 rounded-full overflow-hidden border-2 border-yellow-400 shadow-lg shadow-yellow-500/10">
+            <img src="logo-white-hoodie-boy.png" alt="Admin Mascot Avatar" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <div class="inline-flex items-center space-x-2 text-neon-green bg-neon-green/10 px-3 py-1 rounded-md text-xs font-bold uppercase tracking-widest border border-neon-green/20 mb-2">
+              <span class="w-1.5 h-1.5 bg-neon-green rounded-full animate-pulse"></span>
+              <span>Console Access Granted</span>
+            </div>
+            <h1 class="text-3xl font-black text-white uppercase tracking-wider">
+              Admin <span class="text-neon-green">Content Console</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- Admin Tabs -->
+        <div class="flex flex-wrap gap-2" id="admin-tabs">
+          <button data-tab="analytics" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-black uppercase tracking-wider transition-all bg-neon-green text-black shadow-lg shadow-neon-green/20">Local Status</button>
+          <button data-tab="downloads" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-black uppercase tracking-wider transition-all bg-gray-900 text-gray-400 border border-gray-800 hover:text-white">Downloads Mgr</button>
+          <button data-tab="guides" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-black uppercase tracking-wider transition-all bg-gray-900 text-gray-400 border border-gray-800 hover:text-white">Guides Mgr</button>
+          <button data-tab="logs" class="admin-tab-btn px-4 py-2 rounded-lg text-xs font-black uppercase tracking-wider transition-all bg-gray-900 text-gray-400 border border-gray-800 hover:text-white">Security Logs</button>
+        </div>
+      </div>
+
+      <!-- TAB: LOCAL STATUS / ANALYTICS -->
+      <div id="admin-tab-analytics" class="admin-tab-content space-y-8">
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-6">
+          <div class="bg-[#11141e] border border-gray-800 rounded-2xl p-6">
+            <span class="text-xs text-gray-500 font-bold uppercase tracking-widest">Active Schema Mode</span>
+            <h4 class="text-xl font-black text-white mt-1">LocalSync Storage</h4>
+            <span class="text-xs text-neon-green font-semibold block mt-2">● Connected to browser memory</span>
+          </div>
+          <div class="bg-[#11141e] border border-gray-800 rounded-2xl p-6">
+            <span class="text-xs text-gray-500 font-bold uppercase tracking-widest">Registered Files</span>
+            <h4 class="text-xl font-black text-neon-green mt-1" id="admin-stats-downloads">0 Assets</h4>
+            <span class="text-xs text-gray-400 font-semibold block mt-2">Mods, Packs, Shaders, Maps</span>
+          </div>
+          <div class="bg-[#11141e] border border-gray-800 rounded-2xl p-6">
+            <span class="text-xs text-gray-500 font-bold uppercase tracking-widest">Registered Guides</span>
+            <h4 class="text-xl font-black text-mc-cyan mt-1" id="admin-stats-guides">0 Articles</h4>
+            <span class="text-xs text-gray-400 font-semibold block mt-2">Tutorials & News Releases</span>
+          </div>
+          <div class="bg-[#11141e] border border-gray-800 rounded-2xl p-6">
+            <span class="text-xs text-gray-500 font-bold uppercase tracking-widest">Database Node Response</span>
+            <h4 class="text-xl font-black text-white mt-1">Active Trace</h4>
+            <span class="text-xs text-neon-green font-bold block mt-2">✔ Integrity Check Pass</span>
+          </div>
+        </div>
+
+        <div class="bg-[#11141e] border border-gray-800 rounded-3xl p-6 sm:p-8">
+          <div class="flex justify-between items-center mb-6">
+            <div>
+              <h3 class="text-lg font-bold text-white uppercase tracking-wider">Device Storage Schema Integrity</h3>
+              <p class="text-xs text-gray-500">Live inspection array tracking state coherence and base64 allocation.</p>
+            </div>
+            <span class="text-xs bg-neon-green/10 text-neon-green border border-neon-green/20 px-3 py-1 rounded">Diagnostics OK</span>
+          </div>
+
+          <div class="bg-gray-950/60 rounded-2xl border border-gray-900/80 p-6 space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+              <div class="p-4 bg-[#11141e] border border-gray-800 rounded-xl">
+                <span class="text-xs text-gray-500 font-bold uppercase">Base64 Binary Cache</span>
+                <div class="text-lg font-extrabold text-white mt-1">Standby</div>
+                <p class="text-[10px] text-gray-600 mt-1">Awaiting direct admin file uploads</p>
+              </div>
+              <div class="p-4 bg-[#11141e] border border-gray-800 rounded-xl">
+                <span class="text-xs text-gray-500 font-bold uppercase">Local Scheme Sanitizer</span>
+                <div class="text-lg font-extrabold text-neon-green mt-1">Fully Functional</div>
+                <p class="text-[10px] text-gray-600 mt-1">Cleans escaped literals automatically</p>
+              </div>
+              <div class="p-4 bg-[#11141e] border border-gray-800 rounded-xl">
+                <span class="text-xs text-gray-500 font-bold uppercase">Heuristics Engine</span>
+                <div class="text-lg font-extrabold text-mc-cyan mt-1">Local Sandbox</div>
+                <p class="text-[10px] text-gray-600 mt-1">Active trace loop online</p>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-gray-900/60">
+              <span class="text-xs text-gray-500 font-bold uppercase tracking-widest block mb-3">Live Integrity Trace Flow</span>
+              <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono bg-gray-950 p-4 rounded-xl border border-gray-900">
+                <div class="flex items-center space-x-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-neon-green animate-pulse"></span>
+                  <span class="text-gray-400">LocalStorage Registry:</span>
+                  <span class="text-neon-green font-bold">Online</span>
+                </div>
+                <div class="text-gray-600 font-black">---&gt;</div>
+                <div class="flex items-center space-x-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-mc-cyan"></span>
+                  <span class="text-gray-400">Default Assets:</span>
+                  <span class="text-mc-cyan font-bold">Synchronized</span>
+                </div>
+                <div class="text-gray-600 font-black">---&gt;</div>
+                <div class="flex items-center space-x-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-neon-green animate-pulse"></span>
+                  <span class="text-gray-400">Security Gateways:</span>
+                  <span class="text-neon-green font-bold">Trace Passed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: DOWNLOADS MANAGER -->
+      <div id="admin-tab-downloads" class="admin-tab-content hidden space-y-12">
+        <!-- New Download Form -->
+        <div class="bg-[#11141e] border border-gray-800 rounded-3xl p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-white uppercase tracking-wider mb-6">Create New Download File</h3>
+          
+          <form id="admin-add-download-form" class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="md:col-span-2">
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Item Title / Name *</label>
+                <input type="text" id="dl-form-title" required placeholder="e.g. OptiFine Ultra HD 1.21" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Game Version</label>
+                <input type="text" id="dl-form-version" required placeholder="e.g. 1.21.0" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Category Type</label>
+                <select id="dl-form-category" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+                  <option>Mods</option>
+                  <option>Resource Packs</option>
+                  <option>Shaders</option>
+                  <option>Maps</option>
+                  <option>Clients</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Pack Size</label>
+                <input type="text" id="dl-form-size" placeholder="e.g. 15.4 MB" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Author Developer</label>
+                <input type="text" id="dl-form-author" placeholder="e.g. TeamSpigot" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-neon-green uppercase tracking-widest mb-2">Thumbnail Uploader (Direct File)</label>
+                <input type="file" id="dl-form-file" accept="image/*" class="w-full text-xs text-gray-400 bg-gray-950/80 file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-neon-green file:text-black hover:file:bg-emerald-400 focus:outline-none">
+              </div>
+            </div>
+
+            <!-- Upload preview -->
+            <div id="dl-form-preview-container" class="hidden p-4 bg-gray-950 border border-gray-800 rounded-xl flex items-center space-x-4">
+              <img id="dl-form-preview-img" src="" alt="preview" class="w-16 h-12 object-cover rounded-md">
+              <span class="text-xs text-gray-400">Custom image payload loaded and converted to Base64 schema. Ready to sync on submit!</span>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Short Abstract / Description *</label>
+              <input type="text" id="dl-form-shortDesc" required placeholder="Brief summary shown on main card deck..." class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Full Description Detail</label>
+              <textarea id="dl-form-longDesc" rows="4" placeholder="Extensive detail explaining what the mod does, architecture, installation configs, etc..." class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none"></textarea>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Features List (one bullet per line)</label>
+                <textarea id="dl-form-features" rows="3" placeholder="Bullet feature 1&#10;Bullet feature 2&#10;Bullet feature 3..." class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none"></textarea>
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Installation Steps (one instruction per line)</label>
+                <textarea id="dl-form-steps" rows="3" placeholder="Step 1&#10;Step 2&#10;Step 3..." class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none"></textarea>
+              </div>
+            </div>
+
+            <div class="pt-4 flex justify-end">
+              <button type="submit" class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-neon-green to-teal-500 text-black font-extrabold text-sm uppercase tracking-wider hover:brightness-110">
+                Publish Download Asset
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Downloads Grid manager -->
+        <div class="bg-[#11141e] border border-gray-800 rounded-3xl p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-white uppercase tracking-wider mb-6">Listed Resources</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm border-collapse">
+              <thead>
+                <tr class="border-b border-gray-800 text-gray-500 font-bold uppercase tracking-widest text-xs">
+                  <th class="pb-3 pr-4">Resource</th>
+                  <th class="pb-3 px-4">Category</th>
+                  <th class="pb-3 px-4">Version</th>
+                  <th class="pb-3 px-4">Safety Audit</th>
+                  <th class="pb-3 pl-4 text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-800/50" id="admin-downloads-table">
+                <!-- Dynamic injection from app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: GUIDES MANAGER -->
+      <div id="admin-tab-guides" class="admin-tab-content hidden space-y-12">
+        <div class="bg-[#11141e] border border-gray-800 rounded-3xl p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-white uppercase tracking-wider mb-6">Publish New Blog / Guide Article</h3>
+
+          <form id="admin-add-guide-form" class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="md:col-span-2">
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Article Headline / Title *</label>
+                <input type="text" id="guide-form-title" required placeholder="e.g. How to Setup a Minecraft server with friends" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Category Topic</label>
+                <select id="guide-form-category" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+                  <option>Tutorials</option>
+                  <option>Optimization</option>
+                  <option>Updates</option>
+                  <option>Redstone Tech</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div>
+                <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Estimated Reading Time</label>
+                <input type="text" id="guide-form-readtime" placeholder="e.g. 5 min read" class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+              </div>
+              <div class="md:col-span-2">
+                <label class="block text-xs font-bold text-neon-green uppercase tracking-widest mb-2">Article Thumbnail Image</label>
+                <input type="file" id="guide-form-file" accept="image/*" class="w-full text-xs text-gray-400 bg-gray-950/80 file:mr-4 file:py-2 file:px-4 file:rounded-md file:border-0 file:text-xs file:font-semibold file:bg-neon-green file:text-black hover:file:bg-emerald-400 focus:outline-none">
+              </div>
+            </div>
+
+            <!-- Guide Image Upload preview -->
+            <div id="guide-form-preview-container" class="hidden p-4 bg-gray-950 border border-gray-800 rounded-xl flex items-center space-x-4">
+              <img id="guide-form-preview-img" src="" alt="preview" class="w-16 h-12 object-cover rounded-md">
+              <span class="text-xs text-gray-400">Article header image loaded. Ready to compile into HTML schema.</span>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Brief Summary (shown on directory index) *</label>
+              <input type="text" id="guide-form-summary" required placeholder="A clean sentence summarizing the guide scope..." class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none">
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Full Body Content * (Support ### header styling)</label>
+              <textarea id="guide-form-content" required rows="8" placeholder="Use standard linebreaks. Use '### Heading Title' to output dynamic bold block headers." class="w-full bg-gray-950 border border-gray-800 focus:border-neon-green rounded-xl px-4 py-3 text-white text-sm focus:outline-none font-mono"></textarea>
+            </div>
+
+            <div class="pt-4 flex justify-end">
+              <button type="submit" class="px-8 py-3.5 rounded-xl bg-gradient-to-r from-mc-cyan to-teal-500 text-black font-extrabold text-sm uppercase tracking-wider">
+                Publish Blog Article
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="bg-[#11141e] border border-gray-800 rounded-3xl p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-white uppercase tracking-wider mb-6">Published Articles</h3>
+          <div class="space-y-4" id="admin-guides-list">
+            <!-- Dynamic injection from app.js -->
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: SECURITY LOGS -->
+      <div id="admin-tab-logs" class="admin-tab-content hidden">
+        <div class="bg-[#11141e] border border-gray-800 rounded-3xl p-6 sm:p-8">
+          <div class="flex justify-between items-center mb-6">
+            <div>
+              <h3 class="text-xl font-bold text-white uppercase tracking-wider">System Node Shell Logs</h3>
+              <p class="text-xs text-gray-500">Parsing live client connection telemetry, database queries, and cache sync actions.</p>
+            </div>
+            <button id="admin-clear-logs" class="px-3 py-1.5 rounded bg-gray-800 text-gray-400 text-xs font-bold hover:bg-gray-700">
+              Clear Feed Logs
+            </button>
+          </div>
+
+          <!-- Shell Box -->
+          <div class="bg-gray-950/90 rounded-2xl p-5 border border-gray-900 h-96 overflow-y-auto font-mono text-xs space-y-2.5 scanline" id="admin-logs-console">
+            <!-- Injected from app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-10 bg-[#05070a] border-t border-gray-900 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 border-b border-gray-900">
+        <!-- Col 1 -->
+        <div class="space-y-4">
+          <a href="#home" class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-full overflow-hidden border-2 border-neon-green shadow-md">
+              <img src="logo-white-hoodie-boy.png" alt="Footer Mascot Logo" class="w-full h-full object-cover">
+            </div>
+            <span class="text-lg font-black tracking-wider text-white uppercase">Techvibe Gamer</span>
+          </a>
+          <p class="text-gray-500 text-xs leading-relaxed">
+            Techvibe Gamer portal offers verified Minecraft optimizations, direct launcher references, shaders, custom maps, and survival mods. Managed securely for creators.
+          </p>
+        </div>
+
+        <!-- Col 2 -->
+        <div>
+          <h4 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-4">Portals Directory</h4>
+          <ul class="space-y-2 text-xs text-gray-500 font-bold">
+            <li><a href="#home" class="hover:text-neon-green transition-colors">Home Portal</a></li>
+            <li><a href="#downloads" class="hover:text-neon-green transition-colors">All Downloads</a></li>
+            <li><a href="#guides" class="hover:text-neon-green transition-colors">Tutorial Articles</a></li>
+            <li><a href="#launchers" class="hover:text-neon-green transition-colors">Recommended Launchers</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div>
+          <h4 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-4">Policies & Safety</h4>
+          <ul class="space-y-2 text-xs text-gray-500 font-bold">
+            <li><a href="#privacy" id="footer-privacy-btn" class="hover:text-neon-green transition-colors">Privacy Policy</a></li>
+            <li><a href="#disclaimer" id="footer-disclaimer-btn" class="hover:text-neon-green transition-colors">Mod Disclaimer</a></li>
+            <li><a href="#contact" class="hover:text-neon-green transition-colors">Security Report Ticket</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-black text-gray-400 uppercase tracking-widest mb-2">Legal Attribution</h4>
+          <p class="text-[10px] text-gray-600 leading-relaxed">
+            Minecraft content and assets are properties of Mojang AB and Microsoft. All other custom assets, screenshots, and listed community modifications published belong to their respective authors.
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-600 font-bold gap-4">
+        <p>© 2026 Techvibe Gamer. Developed using premium responsive web technology.</p>
+        <div class="flex space-x-4">
+          <span class="text-neon-green/70">Secure SSL Connection</span>
+          <span>|</span>
+          <span class="text-mc-cyan/70">Mirror Version: 4.8.2-Release</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- State script link -->
+  <script src="app.js"></script>
+</body>
+</html>
